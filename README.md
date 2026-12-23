@@ -1,18 +1,18 @@
 # 🎮 Valoria Mods
 
-\<p align="center">
- \<strong>Enhancing the Grand Theft Auto VI experience on PC.\</strong>
- \<br>
- A collection of modifications, custom content and tools developed, maintained or supported by Valoria.
-\</p>
+<p align="center">
+  <strong>Enhancing the Grand Theft Auto VI experience on PC.</strong>
+  <br>
+  A collection of modifications, custom content and tools developed, maintained or supported by Valoria.
+</p>
 
-\<p align="center">
-&#x20; \<a href="[https://github.com/Biscuitfr](https://github.com/Biscuitfr)">
-&#x20;   \<img src="[https://img.shields.io/badge/GitHub-Valoria-black?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Valoria-black?style=for-the-badge\&logo=github)" alt="GitHub">
-&#x20; \</a>
-&#x20; \<img src="[https://img.shields.io/badge/Focus-GTA%20VI%20Modding-blue?style=for-the-badge](https://img.shields.io/badge/Focus-GTA%20VI%20Modding-blue?style=for-the-badge)" alt="GTA VI Modding">
-&#x20; \<img src="[https://img.shields.io/badge/Status-Active-success?style=for-the-badge](https://img.shields.io/badge/Status-Active-success?style=for-the-badge)" alt="Active">
-\</p>
+<p align="center">
+  <a href="https://github.com/Biscuitfr">
+    <img src="https://img.shields.io/badge/GitHub-Valoria-black?style=for-the-badge&logo=github" alt="GitHub">
+  </a>
+  <img src="https://img.shields.io/badge/Focus-GTA%20VI%20Modding-blue?style=for-the-badge" alt="GTA VI Modding">
+  <img src="https://img.shields.io/badge/Status-Active-success?style=for-the-badge" alt="Active">
+</p>
 
 ---
 
@@ -32,11 +32,11 @@ Each project is intended to be documented and organized to make installation, co
 
 ### GTA VI Real Vehicles Pack — Valoria
 
-\<p align="center">
-&#x20; \<a href="[https://github.com/Biscuitfr/gta6-real-vehicles-pack-valoria](https://github.com/Biscuitfr/gta6-real-vehicles-pack-valoria)">
-&#x20;   \<img src="[https://img.shields.io/badge/Explore-GTA%20VI%20Real%20Vehicles%20Pack-blue?style=for-the-badge&logo=github](https://img.shields.io/badge/Explore-GTA%20VI%20Real%20Vehicles%20Pack-blue?style=for-the-badge\&logo=github)" alt="Explore Vehicle Pack">
-&#x20; \</a>
-\</p>
+<p align="center">
+  <a href="https://github.com/Biscuitfr/gta6-real-vehicles-pack-valoria">
+    <img src="https://img.shields.io/badge/Explore-GTA%20VI%20Real%20Vehicles%20Pack-blue?style=for-the-badge&logo=github" alt="Explore Vehicle Pack">
+  </a>
+</p>
 
 A community continuation of the original **GTA VI Real Vehicles Pack**, initially created by **Politohh**.
 
@@ -149,16 +149,16 @@ Please respect the rights and redistribution conditions of all contributors and 
 
 ## 🌐 Official Links
 
-\<p align="center">   \<a href="[https://x.com/TomRico5](https://x.com/TomRico5)">     \<img src="[https://img.shields.io/badge/X-Follow%20Valoria-black?style=for-the-badge&logo=x](https://img.shields.io/badge/X-Follow%20Valoria-black?style=for-the-badge\&logo=x)" alt="Follow Valoria on X">   \</a>   \<a href="[https://discord.gg/BASZ5w4bzp](https://discord.gg/BASZ5w4bzp)">     \<img src="[https://img.shields.io/badge/Discord-Join%20Community-5865F2?style=for-the-badge&logo=discord&logoColor=white](https://img.shields.io/badge/Discord-Join%20Community-5865F2?style=for-the-badge\&logo=discord\&logoColor=white)" alt="Join our Discord">   \</a>   \<a href="[https://www.youtube.com/@valoria_fr](https://www.youtube.com/@valoria_fr)">     \<img src="[https://img.shields.io/badge/YouTube-Subscribe-red?style=for-the-badge&logo=youtube&logoColor=white](https://img.shields.io/badge/YouTube-Subscribe-red?style=for-the-badge\&logo=youtube\&logoColor=white)" alt="Subscribe to Valoria">   \</a> \</p>
+<p align="center">   <a href="https://x.com/TomRico5">     <img src="https://img.shields.io/badge/X-Follow%20Valoria-black?style=for-the-badge&logo=x" alt="Follow Valoria on X">   </a>   <a href="https://discord.gg/BASZ5w4bzp">     <img src="https://img.shields.io/badge/Discord-Join%20Community-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Join our Discord">   </a>   <a href="https://www.youtube.com/@valoria_fr">     <img src="https://img.shields.io/badge/YouTube-Subscribe-red?style=for-the-badge&logo=youtube&logoColor=white" alt="Subscribe to Valoria">   </a> </p>
 
-\<p align="center">   \<a href="[https://x.com/TomRico5](https://x.com/TomRico5)">X / Twitter\</a> •   \<a href="[https://discord.gg/BASZ5w4bzp](https://discord.gg/BASZ5w4bzp)">Discord\</a> •   \<a href="[https://www.youtube.com/@valoria_fr](https://www.youtube.com/@valoria_fr)">YouTube\</a> \</p>
+<p align="center">   <a href="https://x.com/TomRico5">X / Twitter</a> •   <a href="https://discord.gg/BASZ5w4bzp">Discord</a> •   <a href="https://www.youtube.com/@valoria_fr">YouTube</a> </p>
 
 ---
 
-\<p align="center">
-&#x20; \<strong>VALORIA MODS\</strong>
-&#x20; \<br>
-&#x20; \<sub>Creating. Modifying. Improving.\</sub>
-&#x20; \<br>\<br>
-&#x20; \<sub>Built for the GTA VI PC modding community.\</sub>
-\</p>
+<p align="center">
+  <strong>VALORIA MODS</strong>
+  <br>
+  <sub>Creating. Modifying. Improving.</sub>
+  <br><br>
+  <sub>Built for the GTA VI PC modding community.</sub>
+</p>
