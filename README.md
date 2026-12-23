@@ -1,9 +1,9 @@
 # 🎮 Valoria Mods
 
 \<p align="center">
-&#x20; \<strong>Enhancing the Grand Theft Auto VI experience on PC.\</strong>
-&#x20; \<br>
-&#x20; A collection of modifications, custom content and tools developed, maintained or supported by Valoria.
+ \<strong>Enhancing the Grand Theft Auto VI experience on PC.\</strong>
+ \<br>
+ A collection of modifications, custom content and tools developed, maintained or supported by Valoria.
 \</p>
 
 \<p align="center">
