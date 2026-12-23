@@ -149,9 +149,9 @@ Please respect the rights and redistribution conditions of all contributors and 
 
 ## 🌐 Official Links
 
-<p align="center">   <a href="https://x.com/TomRico5">     <img src="https://img.shields.io/badge/X-Follow%20Valoria-black?style=for-the-badge&logo=x" alt="Follow Valoria on X">   </a>   <a href="https://discord.gg/BASZ5w4bzp">     <img src="https://img.shields.io/badge/Discord-Join%20Community-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Join our Discord">   </a>   <a href="https://www.youtube.com/@valoria_fr">     <img src="https://img.shields.io/badge/YouTube-Subscribe-red?style=for-the-badge&logo=youtube&logoColor=white" alt="Subscribe to Valoria">   </a> </p>
+<p align="center">   <a href="https://x.com/TomRico5">     <img src="https://img.shields.io/badge/X-Follow%20Valoria-black?style=for-the-badge&logo=x" alt="Follow Valoria on X">   </a>   <a href="https://discord.gg/JAhaAT8bnj">     <img src="https://img.shields.io/badge/Discord-Join%20Community-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Join our Discord">   </a>   <a href="https://www.youtube.com/@valoria_fr">     <img src="https://img.shields.io/badge/YouTube-Subscribe-red?style=for-the-badge&logo=youtube&logoColor=white" alt="Subscribe to Valoria">   </a> </p>
 
-<p align="center">   <a href="https://x.com/TomRico5">X / Twitter</a> •   <a href="https://discord.gg/BASZ5w4bzp">Discord</a> •   <a href="https://www.youtube.com/@valoria_fr">YouTube</a> </p>
+<p align="center">   <a href="https://x.com/TomRico5">X / Twitter</a> •   <a href="https://discord.gg/JAhaAT8bnj">Discord</a> •   <a href="https://www.youtube.com/@valoria_fr">YouTube</a> </p>
 
 ---
 
