@@ -1,102 +1,162 @@
 # 🎮 Valoria Mods
 
-<p align="center">
-  <strong>Enhancing the Grand Theft Auto VI experience on PC.</strong>
-</p>
+\<p align="center">
+&#x20; \<strong>Enhancing the Grand Theft Auto VI experience on PC.\</strong>
+&#x20; \<br>
+&#x20; A collection of modifications, custom content and tools developed, maintained or supported by Valoria.
+\</p>
 
-<p align="center">
-  A collection of modifications, custom content and resources developed and maintained by Valoria.
-</p>
+\<p align="center">
+&#x20; \<a href="[https://github.com/Biscuitfr](https://github.com/Biscuitfr)">
+&#x20;   \<img src="[https://img.shields.io/badge/GitHub-Valoria-black?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Valoria-black?style=for-the-badge\&logo=github)" alt="GitHub">
+&#x20; \</a>
+&#x20; \<img src="[https://img.shields.io/badge/Focus-GTA%20VI%20Modding-blue?style=for-the-badge](https://img.shields.io/badge/Focus-GTA%20VI%20Modding-blue?style=for-the-badge)">
+&#x20; \<img src="[https://img.shields.io/badge/Status-Active-success?style=for-the-badge](https://img.shields.io/badge/Status-Active-success?style=for-the-badge)">
+\</p>
 
 ---
 
-## 📖 About
+## 📖 About Valoria
 
-**Valoria Mods** is a repository dedicated to Grand Theft Auto VI modding on PC.
+**Valoria Mods** is a project dedicated to the GTA VI PC modding community.
 
-This repository serves as a central location for all modifications developed, maintained or shared under the Valoria name. Its purpose is to provide a structured collection of mods and resources designed to expand, customize and improve the overall GTA VI experience.
+Our goal is to create, maintain and share modifications that expand the possibilities of Grand Theft Auto VI on PC.
 
-From visual enhancements to gameplay adjustments and custom modifications, Valoria aims to explore the possibilities offered by GTA VI on PC and contribute to the growing modding community.
+This repository acts as a central hub for Valoria's projects, bringing together different modifications, tools, resources and community-driven initiatives.
 
-Each project is intended to be documented and organized to make installation, configuration and usage as straightforward as possible.
+Whether it's vehicle replacements, graphical improvements, gameplay modifications or experimental projects, Valoria aims to contribute to the growing GTA VI modding ecosystem.
+
+## 🚗 Featured Project
+
+### GTA VI Real Vehicles Pack — Valoria
+
+\<a href="[https://github.com/Biscuitfr/gta6-real-vehicles-pack-valoria](https://github.com/Biscuitfr/gta6-real-vehicles-pack-valoria)">   \<img src="[https://img.shields.io/badge/Explore-GTA%20VI%20Real%20Vehicles%20Pack-blue?style=for-the-badge&logo=github](https://img.shields.io/badge/Explore-GTA%20VI%20Real%20Vehicles%20Pack-blue?style=for-the-badge\&logo=github)" alt="Explore Vehicle Pack"> \</a>
+
+A community continuation of the original **GTA VI Real Vehicles Pack**, initially created by **Politohh**.
+
+This project aims to bring **157 real-world vehicle replacements** into GTA VI, with ongoing development and improvements under Valoria.
+
+**Project highlights:**
+
+- 🚘 157 real-world vehicle replacements.
+- 🔧 Development and maintenance by Valoria.
+- 🛠️ Built around Vodka, OpenSix Lite and Kerosene.
+- 📦 Installation and configuration tools.
+- 🔄 Ongoing improvements and compatibility testing.
+
+\<sub>Currently a work in progress.\</sub>
+
+**Repository:** [gta6-real-vehicles-pack-valoria](https://github.com/Biscuitfr/gta6-real-vehicles-pack-valoria)
+
+---
 
 ## 🎯 Project Goals
 
-The main objectives of Valoria Mods are:
+Valoria Mods focuses on several areas:
 
 - **Mod Development** — Create and maintain custom modifications for GTA VI.
-- **Customization** — Provide additional ways to personalize the game experience.
-- **Enhancements** — Explore improvements to different aspects of the game.
-- **Organization** — Keep all Valoria modifications accessible in one repository.
-- **Documentation** — Provide clear information, installation instructions and relevant details for each mod.
-- **Community** — Contribute to the GTA VI PC modding ecosystem by sharing projects and resources.
+- **Customization** — Offer new ways to personalize the game.
+- **Enhancements** — Explore improvements to graphics, vehicles and gameplay.
+- **Innovation** — Experiment with new ideas and modding possibilities.
+- **Organization** — Keep Valoria projects accessible and documented.
+- **Community** — Share knowledge and contribute to the GTA VI modding scene.
 
 ## 📦 Repository Contents
 
-This repository may include different types of modifications and related resources, such as:
+The repository and its associated projects may include:
 
-| Category | Description |
-|---|---|
-| 🎨 Graphics | Visual modifications and graphical enhancements. |
-| 🚗 Vehicles | Vehicle-related modifications and customization. |
-| 👤 Characters | Character models, textures and appearance modifications. |
-| ⚙️ Gameplay | Modifications affecting gameplay elements. |
-| 🛠️ Utilities | Tools and additional resources for modding. |
-| 📁 Miscellaneous | Other modifications and experimental projects. |
+| Category        | Description                                              |
+| --------------- | -------------------------------------------------------- |
+| 🎨 Graphics     | Visual modifications and graphical enhancements.         |
+| 🚗 Vehicles     | Vehicle replacements, models and customization.          |
+| 👤 Characters   | Character models, textures and appearance modifications. |
+| ⚙️ Gameplay     | Gameplay adjustments and new features.                   |
+| 🛠️ Utilities   | Modding tools and additional resources.                  |
+| 🧪 Experimental | Projects and features currently under development.       |
 
-The available categories and content may evolve as new projects are developed and added.
+New categories and projects may be introduced as Valoria continues to grow.
 
-## 📥 Installation
+## 📥 Installation & Usage
 
-Installation instructions may vary depending on the modification.
+Installation procedures depend on the individual modification.
 
-Each mod should include its own documentation whenever necessary, detailing:
+Each project should provide its own documentation, including:
 
 1. Required dependencies and tools.
-2. Installation files and their destination.
-3. Configuration instructions, if applicable.
-4. Additional requirements or compatibility information.
+2. Installation instructions.
+3. Configuration details.
+4. Compatibility information.
+5. Known issues and troubleshooting.
 
-**Please read the documentation provided with each modification before installing it.**
+**Always read the documentation provided with each project before installing a modification.**
 
-## ⚠️ Compatibility & Disclaimer
-
-- Mods are intended for the PC version of Grand Theft Auto VI unless otherwise specified.
-- Compatibility may vary depending on the game version and installed modifications.
-- Some modifications may require additional tools or dependencies.
-- Always keep a backup of your original game files before installing modifications.
-- Use modifications at your own discretion.
-
-Modding support and compatibility information will be updated as more information becomes available.
-
-## 🔄 Updates & Maintenance
+## 🔄 Updates & Development
 
 Valoria Mods is an evolving project.
 
-New modifications, improvements, bug fixes and compatibility updates may be added over time. Existing projects may also receive updates to improve stability, functionality or compatibility with newer game versions.
+Development may include:
 
-Check this repository regularly for the latest releases and changes.
+- New modifications and features.
+- Bug fixes and performance improvements.
+- Compatibility updates.
+- Improvements to existing tools and installers.
+- New experimental projects.
 
-## 🤝 Contributions
+Follow our repositories and social platforms to stay informed about development progress and upcoming releases.
+
+## 🤝 Contributions & Community
 
 Suggestions, feedback and bug reports are welcome.
 
-If you encounter an issue with one of the modifications or have an idea for improvement, feel free to open an issue in this repository.
+If you encounter an issue or have an idea for improvement, feel free to open an issue in the relevant repository.
 
-Please provide as much relevant information as possible when reporting a problem, including the affected modification, game version and steps to reproduce the issue.
+When reporting a problem, include:
+
+- The affected modification.
+- Your game version.
+- Relevant screenshots or logs.
+- Steps to reproduce the issue.
+
+Contributions and collaboration are welcome, provided they respect the original creators and applicable usage conditions.
 
 ## 📜 Credits & Rights
 
-All modifications published under the Valoria name remain subject to their respective licenses and usage conditions.
+All original Valoria projects remain subject to their respective licenses and usage conditions.
 
-Please do not redistribute, re-upload, modify or claim ownership of Valoria's original work without appropriate permission.
+Third-party resources, models, tools and assets remain the property of their respective creators.
 
-Third-party resources, when used, remain the property of their respective creators.
+Credits and attribution are provided within the relevant project documentation whenever applicable.
+
+Please respect the rights and redistribution conditions of all contributors and original authors.
 
 ---
 
-<p align="center">
-  <strong>VALORIA MODS</strong>
-  <br>
-  <sub>Built for the GTA VI PC modding community.</sub>
-</p>
+## 🌐 Official Links
+
+\<p align="center">
+&#x20; \<a href="[https://x.com/TomRico5](https://x.com/TomRico5)">
+&#x20;   \<img src="[https://img.shields.io/badge/X-Follow%20Valoria-black?style=for-the-badge&logo=x](https://img.shields.io/badge/X-Follow%20Valoria-black?style=for-the-badge\&logo=x)" alt="X">
+&#x20; \</a>
+&#x20; \<a href="[https://discord.gg/BASZ5w4bzp](https://discord.gg/BASZ5w4bzp)">
+&#x20;   \<img src="[https://img.shields.io/badge/Discord-Join%20Community-5865F2?style=for-the-badge&logo=discord&logoColor=white](https://img.shields.io/badge/Discord-Join%20Community-5865F2?style=for-the-badge\&logo=discord\&logoColor=white)" alt="Discord">
+&#x20; \</a>
+&#x20; \<a href="[https://www.youtube.com/@valoria_fr](https://www.youtube.com/@valoria_fr)">
+&#x20;   \<img src="[https://img.shields.io/badge/YouTube-Subscribe-red?style=for-the-badge&logo=youtube&logoColor=white](https://img.shields.io/badge/YouTube-Subscribe-red?style=for-the-badge\&logo=youtube\&logoColor=white)" alt="YouTube">
+&#x20; \</a>
+\</p>
+
+\<p align="center">
+&#x20; \<a href="[https://x.com/TomRico5](https://x.com/TomRico5)">X / Twitter\</a> •
+&#x20; \<a href="[https://discord.gg/BASZ5w4bzp](https://discord.gg/BASZ5w4bzp)">Discord\</a> •
+&#x20; \<a href="[https://www.youtube.com/@valoria_fr](https://www.youtube.com/@valoria_fr)">YouTube\</a>
+\</p>
+
+---
+
+\<p align="center">
+&#x20; \<strong>VALORIA MODS\</strong>
+&#x20; \<br>
+&#x20; \<sub>Creating. Modifying. Improving.\</sub>
+&#x20; \<br>\<br>
+&#x20; \<sub>Built for the GTA VI PC modding community.\</sub>
+\</p>
